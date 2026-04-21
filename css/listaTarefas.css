@@ -1,0 +1,41 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(247, 218, 237);
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 30px;
+    width: 400px;
+}
+
+li {
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.concluida {
+    text-decoration: line-through;
+    color: white;
+}
+
+.btnEnviar {
+    text-decoration: none;
+    background-color: rgb(247, 218, 237);
+    color: #ffffff;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 2px;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+.btnEnviar:hover {
+    background-color: #f3f3e0;
+}
